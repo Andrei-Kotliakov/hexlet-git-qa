@@ -3,3 +3,4 @@ Hello, Hexlet! How are you?
 =======
 no code no pain
 >>>>>>> b16719a (change INFO README)
+experiment with amend
